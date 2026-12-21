@@ -1,12 +1,23 @@
-# Santiago Suarez Lara
+<h1 align="center">Santiago Suarez Lara</h1>
 
-### Backend & AI Developer
+<h3 align="center">Backend &amp; AI Developer</h3>
+
+<p align="center">
+  I build scalable backend systems, REST APIs, real-time applications, and AI-powered workflows —<br />
+  designing reliable systems and turning ideas into production-ready software.
+</p>
 
 <p align="center">
   <img src="./assets/cobra-banner.svg" alt="Pixel art cobra in Python blue and yellow" width="720" />
 </p>
 
-I build scalable backend systems, REST APIs, real-time applications, and AI-powered workflows — designing reliable systems and turning ideas into production-ready software.
+<p align="center">
+  <a href="https://github.com/SantiagoSuarezL"><img src="https://img.shields.io/badge/GitHub-3776AB?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/santiago-suarez-7ab192333/"><img src="https://img.shields.io/badge/LinkedIn-FFD21E?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn" /></a>
+  <a href="mailto:santiagosl1029@gmail.com"><img src="https://img.shields.io/badge/Email-3776AB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <!-- TODO(portfolio): replace href="#" with your real portfolio URL -->
+  <a href="#"><img src="https://img.shields.io/badge/Portfolio-FFD21E?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio (placeholder)" /></a>
+</p>
 
 ---
 
