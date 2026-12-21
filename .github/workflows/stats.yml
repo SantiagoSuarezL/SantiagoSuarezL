@@ -1,0 +1,36 @@
+name: generate stats card
+
+on:
+  # run automatically every day, offset from the snake workflow
+  schedule:
+    - cron: "10 0 * * *"
+
+  # allows to manually run the job at any time
+  workflow_dispatch:
+
+jobs:
+  generate:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: check out repository
+        uses: actions/checkout@v4
+
+      # generates stats-light.svg and stats-dark.svg into dist/ from the public GitHub GraphQL API
+      - name: generate stats cards
+        run: python3 scripts/generate_stats.py dist "${{ github.repository_owner }}"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # push the content of <build_dir> to a branch
+      # the content will be available at https://raw.githubusercontent.com/<github_user>/<repository>/<target_branch>/<file> , or as github page
+      - name: push stats cards to the stats branch
+        uses: crazy-max/ghaction-github-pages@v5
+        with:
+          target_branch: stats
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
