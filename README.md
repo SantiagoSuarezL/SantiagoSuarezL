@@ -1,50 +1,119 @@
-# Santiago Suarez Lara 👋
+# Santiago Suarez Lara
 
 ### Backend & AI Developer
 
-I build scalable backend systems, REST APIs, real-time applications, and AI-powered workflows.
+<p align="center">
+  <img src="./assets/cobra-banner.svg" alt="Pixel art cobra in Python blue and yellow" width="720" />
+</p>
 
-I enjoy solving complex engineering problems, designing reliable systems, and turning ideas into production-ready software.
+I build scalable backend systems, REST APIs, real-time applications, and AI-powered workflows — designing reliable systems and turning ideas into production-ready software.
 
 ---
 
-## 👨🏻‍💻 About Me
+## What I do
 
-* 💻 Backend-focused Systems Engineer with experience building APIs, automation tools, and web applications.
-* 🐍 Mainly working with **Python, Django, and Django REST Framework**.
-* 🤖 Interested in **AI/LLM systems, multi-model workflows, and AI-powered applications**.
-* ☁️ Exploring **cloud architecture, distributed systems, and scalable infrastructure**.
-* 🧪 I care about testing, reliability, automation, and maintainable code.
-* 🚀 Currently building autonomous AI-driven systems and developer-focused tools.
+- **Backend systems** — REST APIs and services with Python, Django / DRF, and FastAPI on PostgreSQL, built for durability (queues, retries, observability) over demos.
+- **AI workflows** — embeddings and semantic search, LLM-powered tools, and developer tooling for AI agents.
+- **Reliability by default** — testing, automation, and maintainable code; systems that survive crashes, not just happy paths.
+- **Exploring** — cloud architecture, distributed systems, and scalable infrastructure.
 
 ---
 
-## 🛠️ Tech Stack
+## Featured work
 
-<p align="center">
+### [local-media-downloader](https://github.com/SantiagoSuarezL/local-media-downloader)
 
-<img src="https://skillicons.dev/icons?i=python,django,fastapi,ts,js,nodejs,react,nextjs,astro,postgres,supabase,docker,aws,gcp,githubactions,git,github" />
+Local-first media download and transformation service (yt-dlp based): loopback-only modular monolith with a SQLite-backed durable job queue, live progress over SSE, cancel/retry with backoff, and a browser extension for one-click handoff.
 
+**Stack:** Python · SQLite · SSE · browser extension
+
+### [HF-Chroma](https://github.com/SantiagoSuarezL/HF-Chroma)
+
+Semantic search and document Q&A: Hugging Face embeddings (`all-MiniLM-L6-v2`) stored in ChromaDB to find relevant documents and answer questions from their content.
+
+**Stack:** Python · Sentence Transformers · ChromaDB
+
+### [memory-scaffold](https://github.com/SantiagoSuarezL/memory-scaffold)
+
+Developer tool that installs persistent memory structure for AI agents into a target project with a single command — opinionated by design, pure Python 3 standard library, zero dependencies.
+
+**Stack:** Python 3 stdlib · AI agent tooling
+
+---
+
+## The workbench
+
+### Backend
+
+<p>
+  <a href="https://www.python.org/"><img src="./assets/tools/python.svg" alt="Python" width="104" height="60" /></a>
+  <a href="https://www.djangoproject.com/"><img src="./assets/tools/django.svg" alt="Django" width="104" height="60" /></a>
+  <a href="https://fastapi.tiangolo.com/"><img src="./assets/tools/fastapi.svg" alt="FastAPI" width="104" height="60" /></a>
+  <a href="https://jwt.io/"><img src="./assets/tools/jwt.svg" alt="JWT" width="104" height="60" /></a>
+  <a href="https://nodejs.org/"><img src="./assets/tools/nodejs.svg" alt="Node.js" width="104" height="60" /></a>
 </p>
 
-### AI / LLM
+### Frontend (familiar)
 
-<p align="center">
-
-<img src="https://img.shields.io/badge/Kimi-4C2889?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Qwen-FF6A00?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Opencode-696969?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge" />
-
+<p>
+  <a href="https://www.typescriptlang.org/"><img src="./assets/tools/typescript.svg" alt="TypeScript" width="104" height="60" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="./assets/tools/javascript.svg" alt="JavaScript" width="104" height="60" /></a>
+  <a href="https://react.dev/"><img src="./assets/tools/react.svg" alt="React" width="104" height="60" /></a>
+  <a href="https://nextjs.org/"><img src="./assets/tools/nextjs.svg" alt="Next.js" width="104" height="60" /></a>
+  <a href="https://astro.build/"><img src="./assets/tools/astro.svg" alt="Astro" width="104" height="60" /></a>
 </p>
 
-### Testing & Development
+### Infra & delivery
+
+<p>
+  <a href="https://www.docker.com/"><img src="./assets/tools/docker.svg" alt="Docker" width="104" height="60" /></a>
+  <a href="https://github.com/features/actions"><img src="./assets/tools/githubactions.svg" alt="GitHub Actions" width="104" height="60" /></a>
+  <a href="https://git-scm.com/"><img src="./assets/tools/git.svg" alt="Git" width="104" height="60" /></a>
+  <a href="https://aws.amazon.com/"><img src="./assets/tools/aws.svg" alt="AWS" width="104" height="60" /></a>
+  <a href="https://cloud.google.com/"><img src="./assets/tools/gcp.svg" alt="Google Cloud" width="104" height="60" /></a>
+</p>
+
+### Data
+
+<p>
+  <a href="https://www.postgresql.org/"><img src="./assets/tools/postgresql.svg" alt="PostgreSQL" width="104" height="60" /></a>
+  <a href="https://supabase.com/"><img src="./assets/tools/supabase.svg" alt="Supabase" width="104" height="60" /></a>
+</p>
+
+### Testing
+
+<p>
+  <a href="https://playwright.dev/"><img src="./assets/tools/playwright.svg" alt="Playwright" width="104" height="60" /></a>
+  <a href="https://vitest.dev/"><img src="./assets/tools/vitest.svg" alt="Vitest" width="104" height="60" /></a>
+</p>
+
+### AI is on the workbench too
+
+<p>
+  <a href="https://huggingface.co/"><img src="./assets/tools/huggingface.svg" alt="Hugging Face" width="104" height="60" /></a>
+  <a href="https://claude.ai/"><img src="./assets/tools/claude.svg" alt="Claude" width="104" height="60" /></a>
+  <a href="https://opencode.ai/"><img src="./assets/tools/opencode.svg" alt="OpenCode" width="104" height="60" /></a>
+  <a href="https://www.kimi.com/"><img src="./assets/tools/kimi.svg" alt="Kimi" width="104" height="60" /></a>
+  <a href="https://qwen.ai/"><img src="./assets/tools/qwen.svg" alt="Qwen" width="104" height="60" /></a>
+</p>
+
+I build with Hugging Face embeddings and ChromaDB; Claude, OpenCode, Kimi, and Qwen are my daily tooling.
+
+---
+
+## GitHub activity
 
 <p align="center">
-
-<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
-<img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" />
-<img src="https://img.shields.io/badge/REST%20APIs-005571?style=for-the-badge&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
-
+  <img src="https://github-readme-stats.vercel.app/api?username=SantiagoSuarezL&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=false" alt="Santiago Suarez Lara's GitHub statistics" />
 </p>
+
+<!-- Snake image is generated by .github/workflows/snake.yml into the `output` branch after the first push/run. -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SantiagoSuarezL/SantiagoSuarezL/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SantiagoSuarezL/SantiagoSuarezL/output/github-contribution-grid-snake.svg" />
+    <img alt="Snake eating Santiago Suarez Lara's GitHub contributions" src="https://raw.githubusercontent.com/SantiagoSuarezL/SantiagoSuarezL/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
+
