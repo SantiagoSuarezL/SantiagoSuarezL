@@ -32,22 +32,13 @@
 
 ## Featured work
 
-### [local-media-downloader](https://github.com/SantiagoSuarezL/local-media-downloader)
-
-Local-first media download and transformation service (yt-dlp based): loopback-only modular monolith with a SQLite-backed durable job queue, live progress over SSE, cancel/retry with backoff, and a browser extension for one-click handoff.
-
+**[local-media-downloader](https://github.com/SantiagoSuarezL/local-media-downloader)** — Local-first media download and transformation service (yt-dlp based): loopback-only modular monolith with a SQLite-backed durable job queue, live progress over SSE, cancel/retry with backoff, and a browser extension for one-click handoff.<br>
 **Stack:** Python · SQLite · SSE · browser extension
 
-### [HF-Chroma](https://github.com/SantiagoSuarezL/HF-Chroma)
-
-Semantic search and document Q&A: Hugging Face embeddings (`all-MiniLM-L6-v2`) stored in ChromaDB to find relevant documents and answer questions from their content.
-
+**[HF-Chroma](https://github.com/SantiagoSuarezL/HF-Chroma)** — Semantic search and document Q&A: Hugging Face embeddings (`all-MiniLM-L6-v2`) stored in ChromaDB to find relevant documents and answer questions from their content.<br>
 **Stack:** Python · Sentence Transformers · ChromaDB
 
-### [memory-scaffold](https://github.com/SantiagoSuarezL/memory-scaffold)
-
-Developer tool that installs persistent memory structure for AI agents into a target project with a single command — opinionated by design, pure Python 3 standard library, zero dependencies.
-
+**[memory-scaffold](https://github.com/SantiagoSuarezL/memory-scaffold)** — Developer tool that installs persistent memory structure for AI agents into a target project with a single command — opinionated by design, pure Python 3 standard library, zero dependencies.<br>
 **Stack:** Python 3 stdlib · AI agent tooling
 
 ---
