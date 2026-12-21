@@ -17,7 +17,7 @@ jobs:
 
     steps:
       - name: check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
       # generates stats-light.svg and stats-dark.svg into dist/ from the public GitHub GraphQL API
       - name: generate stats cards
@@ -28,7 +28,7 @@ jobs:
       # push the content of <build_dir> to a branch
       # the content will be available at https://raw.githubusercontent.com/<github_user>/<repository>/<target_branch>/<file> , or as github page
       - name: push stats cards to the stats branch
-        uses: crazy-max/ghaction-github-pages@v5
+        uses: crazy-max/ghaction-github-pages@80cf0dddcbee30a0e5f9da6af0402c3aef8d1856 # v5
         with:
           target_branch: stats
           build_dir: dist

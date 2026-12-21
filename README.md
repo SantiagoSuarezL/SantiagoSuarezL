@@ -19,7 +19,9 @@
   <a href="#"><img src="https://img.shields.io/badge/Portfolio-FFD21E?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio (placeholder)" /></a>
 </p>
 
----
+<p align="center">
+  <img src="./assets/pixel-divider.svg" alt="" width="720" height="16" />
+</p>
 
 ## What I do
 
@@ -27,8 +29,6 @@
 - **AI workflows** — embeddings and semantic search, LLM-powered tools, and developer tooling for AI agents.
 - **Reliability by default** — testing, automation, and maintainable code; systems that survive crashes, not just happy paths.
 - **Exploring** — cloud architecture, distributed systems, and scalable infrastructure.
-
----
 
 ## Featured work
 
@@ -40,8 +40,6 @@
 
 **[memory-scaffold](https://github.com/SantiagoSuarezL/memory-scaffold)** — Developer tool that installs persistent memory structure for AI agents into a target project with a single command — opinionated by design, pure Python 3 standard library, zero dependencies.<br>
 **Stack:** Python 3 stdlib · AI agent tooling
-
----
 
 ## The workbench
 
@@ -95,7 +93,9 @@
 
 I build with Hugging Face embeddings and ChromaDB; Claude, OpenCode, Kimi, and Qwen are my daily tooling.
 
----
+<p align="center">
+  <img src="./assets/pixel-divider.svg" alt="" width="720" height="16" />
+</p>
 
 ## GitHub activity
 
@@ -116,5 +116,3 @@ I build with Hugging Face embeddings and ChromaDB; Claude, OpenCode, Kimi, and Q
     <img alt="Snake eating Santiago Suarez Lara's GitHub contributions" src="https://raw.githubusercontent.com/SantiagoSuarezL/SantiagoSuarezL/output/github-contribution-grid-snake.svg" />
   </picture>
 </p>
-
-
