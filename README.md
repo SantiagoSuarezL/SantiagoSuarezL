@@ -54,9 +54,8 @@ Developer tool that installs persistent memory structure for AI agents into a ta
 
 ## The workbench
 
-### Backend
-
 <p>
+<strong>Backend</strong><br />
   <a href="https://www.python.org/"><img src="./assets/tools/python.svg" alt="Python" width="104" height="84" /></a>
   <a href="https://www.djangoproject.com/"><img src="./assets/tools/django.svg" alt="Django" width="104" height="84" /></a>
   <a href="https://fastapi.tiangolo.com/"><img src="./assets/tools/fastapi.svg" alt="FastAPI" width="104" height="84" /></a>
@@ -64,9 +63,8 @@ Developer tool that installs persistent memory structure for AI agents into a ta
   <a href="https://nodejs.org/"><img src="./assets/tools/nodejs.svg" alt="Node.js" width="104" height="84" /></a>
 </p>
 
-### Frontend (familiar)
-
 <p>
+<strong>Frontend (familiar)</strong><br />
   <a href="https://www.typescriptlang.org/"><img src="./assets/tools/typescript.svg" alt="TypeScript" width="104" height="84" /></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="./assets/tools/javascript.svg" alt="JavaScript" width="104" height="84" /></a>
   <a href="https://react.dev/"><img src="./assets/tools/react.svg" alt="React" width="104" height="84" /></a>
@@ -74,9 +72,8 @@ Developer tool that installs persistent memory structure for AI agents into a ta
   <a href="https://astro.build/"><img src="./assets/tools/astro.svg" alt="Astro" width="104" height="84" /></a>
 </p>
 
-### Infra & delivery
-
 <p>
+<strong>Infra &amp; delivery</strong><br />
   <a href="https://www.docker.com/"><img src="./assets/tools/docker.svg" alt="Docker" width="104" height="84" /></a>
   <a href="https://github.com/features/actions"><img src="./assets/tools/githubactions.svg" alt="GitHub Actions" width="104" height="84" /></a>
   <a href="https://git-scm.com/"><img src="./assets/tools/git.svg" alt="Git" width="104" height="84" /></a>
@@ -84,23 +81,20 @@ Developer tool that installs persistent memory structure for AI agents into a ta
   <a href="https://cloud.google.com/"><img src="./assets/tools/gcp.svg" alt="Google Cloud" width="104" height="84" /></a>
 </p>
 
-### Data
-
 <p>
+<strong>Data</strong><br />
   <a href="https://www.postgresql.org/"><img src="./assets/tools/postgresql.svg" alt="PostgreSQL" width="104" height="84" /></a>
   <a href="https://supabase.com/"><img src="./assets/tools/supabase.svg" alt="Supabase" width="104" height="84" /></a>
 </p>
 
-### Testing
-
 <p>
+<strong>Testing</strong><br />
   <a href="https://playwright.dev/"><img src="./assets/tools/playwright.svg" alt="Playwright" width="104" height="84" /></a>
   <a href="https://vitest.dev/"><img src="./assets/tools/vitest.svg" alt="Vitest" width="104" height="84" /></a>
 </p>
 
-### AI is on the workbench too
-
 <p>
+<strong>AI is on the workbench too</strong><br />
   <a href="https://huggingface.co/"><img src="./assets/tools/huggingface.svg" alt="Hugging Face" width="104" height="84" /></a>
   <a href="https://claude.ai/"><img src="./assets/tools/claude.svg" alt="Claude" width="104" height="84" /></a>
   <a href="https://opencode.ai/"><img src="./assets/tools/opencode.svg" alt="OpenCode" width="104" height="84" /></a>
